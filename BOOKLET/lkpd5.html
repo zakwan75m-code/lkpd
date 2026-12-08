@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no1//
+        //for//
+        function nama () {
+            for(let a = 1; a<50; a++){
+                console.log(`tampilkan angka ${a}`);
+            }
+        }try {
+            nama();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+       
+
+        //while//
+        function angka(){
+            let b = 1 
+             while(b < 50){
+                    b++;
+                    console.log(`tampilkan angka B ${b}`);
+            }
+        }try {
+            angka();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+        //do while//
+        function namaC() {
+        let c= 1
+        do {
+            console.log(`tampilkan angka C ${c}`);
+            c++;
+        }while (c <21);
+        }try {
+            namaC();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+        //no2//
+        //for//
+        function roti (){
+            for (let f = 1; f <=50; f++) {
+                if (f % 2 != 0) {
+                    console.log('ganjil ${f}');
+                }else{
+                    console.log('genap ${f}');
+                }
+            }
+        }try {
+            roti();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+        //while//
+        function baru (){
+            let angka = 1
+            while(angka < 50){
+                angka++;
+                if (angka % 2 !=0) {
+                    console.log (`ganjil ${angka}`);
+                }else {
+                    console.log (`genap ${angka}`);
+                }
+            }
+        }try {
+            baru();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+        //do while//
+        function makanan () {
+        let donat = 1;
+        do {
+            if (donat % 2 != 0) {
+                console.log(`ganjil ${donat}`);
+            } else {
+                console.log(`genap ${donat}`);
+            }
+            donat++;
+        } while (donat < 50);
+        }try {
+            makanan();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+
+        //no3
+        function no3(){
+        for (let bilangan = 1; bilangan <=50; bilangan++) {
+            if (bilangan % 2 === 0) {
+                console.log(bilangan);
+            } 
+        }
+        }try {
+            no3();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+        //no4
+        function no4 (){
+        for (let bilangan = 1; bilangan <=50; bilangan++) {
+            if(bilangan %2 === 0) {
+                console.log(bilangan + " adalah bilangan genap");
+            } else {
+                console.log(bilangan + " adalah bilangan ganjil");
+            }
+        }
+        }try {
+            no4();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+        //no5
+        function no5(){
+        let terbesar;
+        let terkecil;
+        let total = 0;
+
+        for (let i = 1; i <= 20; i++) {
+            const bilangan = Number(prompt(`Masukkan bilangan ke-${i}:`));
+
+            if (i === 1) {
+                terbesar = bilangan;
+                terkecil = bilangan;
+            } else {
+                if (bilangan > terbesar) terbesar = bilangan;
+                if (bilangan < terkecil) terkecil = bilangan;
+            }
+
+            total += bilangan;
+        }
+
+        const rataRata = total / 20;
+        alert(
+            "Bilangan terbesar: " + terbesar + "\n"+
+            "Bilangan terkecil: " + terkecil + "\n"+
+            "Rata-rata: " + rataRata
+        );
+        }try {
+            no5();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+    </script>
+</body>
+</html>

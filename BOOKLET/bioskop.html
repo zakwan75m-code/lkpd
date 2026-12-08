@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiket Bioskop AL-Gallagher</title>
+</head>
+<body>
+    <script> 
+        //switch case 1,kode,film,dan harga//
+        let namapelanggan = String (prompt ("Masukan nama"))
+        let kodefilm = Number (prompt ("masukan kode film"))
+        let namafilm = 0
+        let hargafilm = 0 
+        let studio = 0 
+        let biayatambahan = 0 
+        let kodestudio = Number (prompt ("masukan kode studio"))
+        let metodepembayaran = Number (prompt ("masukan metode pembayaran"))
+        let admin = 0 
+        let diskon 
+        let diskontambahan = 0
+        let jumlahtiket = Number (prompt ("masukan jumlah tiket"))
+        let member = String (prompt ("masukan status member"))
+        switch (kodefilm){
+            case 1 :
+                namafilm = "Petualangan Galaksi";
+                hargafilm = 35000;
+            break;
+            case 2 :
+                namafilm = "Misteri Malam";
+                hargafilm = 40000;
+            break;
+            case 3 :
+                namafilm = "Pahlawan Nusantara";
+                hargafilm = 30000;
+            break;
+            case 4 :
+                namafilm = "Dunia Fantasi"
+                hargafilm = 45000;
+            break;
+            default :
+                "Film tidak ditemukan"
+
+        }
+            
+    
+    //switch case 2,kode,studio,biaya tambahan//
+        switch (kodestudio){
+            case 1 :
+                studio = "Reguler";
+                biayatambahan = 0;
+            break;
+            case 2 :
+                studio = "Premium";
+                biayatambahan = 20000;
+            break;
+            case 3:
+                studio = "Vip";
+                biayatambahan = 40000;
+            break;
+            default:
+                "Studio tidak ditemukan"
+    }
+    //switch case 3,metode pembayaran//
+    switch (metodepembayaran){
+            case "E-wallet" :
+                admin = 1000;
+                break;
+            case "Transfer" :
+                admin = 2500;
+                break;
+            case "Kredit" :
+                admin = 5000;
+                break;
+            default :
+                admin = 0;
+    }
+    //if else member dan jumlah tiket//
+    if (member === "Gold" && jumlahtiket >= 5){
+        diskon = 0.1;
+    }else if (member === "Silver"){
+        diskon = 0.1;
+    }else if (member === "Reguler"){
+        diskon = 0.05;
+    }else {
+        diskon = 0;
+    }
+
+    //hitung jumlah tiket//
+    let totalhargatiket = jumlahtiket * (hargafilm + biayatambahan);
+    //proses diskon//
+    let totaldiskon =totalhargatiket - (totalhargatiket * diskon) ; 
+    let totalstrukpembayaran = totalhargatiket - totaldiskon;
+    //kondisi total diatas 300ribu//
+    if (totaldiskon > 300000){
+        diskontambahan = totaldiskon - 25000;
+    }else {
+        diskontambahan = 0 
+    }
+    
+
+    //proses admin//
+    //proses admin metode pembayaran + biaya layanan//
+    let biayalayanan = jumlahtiket * 3000
+    //proses total akhir pembayaran//
+    let totalstrukakhir = totaldiskon + biayalayanan + admin;
+
+    alert("===== STRUK PEMESANAN TIKET CINEMAX =====" + "\n" +
+            "Nama pelanggan : " + namapelanggan +"\n" +
+            "Film :" + namafilm + "\n" +
+            "Studio :" + studio + "\n" +
+            "Jumlah tiket :" + jumlahtiket + "\n" +
+            "Status member :" + member + "\n" +
+            "Total harga awal :" + totalhargatiket + "\n" +
+            "Diskon :" + totaldiskon + "\n" +
+            "Biaya admin :" + admin + "\n" +
+            "TOTAL BAYAR :" + totalstrukakhir + "\n" +
+            "Terima kasih telah memesan tiket di CineMax!"
+    ) 
+    </script>
+    
+</body>
+</html>

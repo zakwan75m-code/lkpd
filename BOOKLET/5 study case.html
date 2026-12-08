@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let namahari = Number (prompt ("Masukan nama hari (1-7)"));
+        let rolelogin =  (prompt ("Masukan role login")) 
+        let kodejurusan =  (prompt ("Masukan kode jurusan"))
+        let jeniskendaraan =  (prompt ("Masukan jenis kendaraan"))
+        let bulan = Number (prompt ("Masukan bulan"))
+        let tarifparkir = "";
+        let jumlahhari = 0;
+        //nama hari//
+        switch (namahari){
+            case 1 :
+                namahari = "senin";
+                break ;
+            case 2 :
+                namahari = "selasa";
+                break;
+            case 3 :
+                namahari = "rabu";
+                break ;
+            case 4 :
+                namahari = "kamis";
+                break;
+            case 5 :
+                namahari = "jumat";
+                break;
+            case 6 :
+                namahari = "sabtu";
+                break;
+            case 7 :
+                namahari = "minggu";
+                break;
+            default :
+                namahari = "Hari tidak valid";
+
+        }
+        //Role login//
+        switch (rolelogin){
+            case "admin" :
+                rolelogin = "Dashboard admin";
+                break;
+            case "guru" :
+                rolelogin = "Dashboard guru";
+                break;
+            case "siswa" :
+                rolelogin = "Dashboard siswa";
+                break;
+            default :
+                rolelogin = "Role tidak dikenali";
+                
+        }
+        //kode jurusan//
+            switch (kodejurusan){
+                case "PPLG" :
+                    kodejurusan = "Pengembangan Perangkat Lunak dan Gim";
+                    break;
+                case "TJKT" :
+                    kodejurusan = "Teknik Jaringan Komputer dan Telekomunikasi";
+                    break;
+                case "DKV" :
+                    kodejurusan = "Desain Komunikasi Visual";
+                    break;
+                default : 
+                    kodejurusan = "Kode salah";
+        }
+        //tarif parkir//
+            switch (jeniskendaraan){
+                case "sepeda" :
+                    tarifparkir = "1000";
+                    break;
+                case "motor" :
+                    tarifparkir = "2000";
+                    break;
+                case "mobil" :
+                    tarifparkir = "5000";
+                    break;
+                default : 
+                    tarifparkir = "Kendaraan tidak dikenal";
+        }
+        //hari dalam bulan//
+            switch (bulan){
+                case 1 :
+                case 3 : 
+                case 5 : 
+                case 7 : 
+                case 8 : 
+                case 10 : 
+                case 12 : 
+                    jumlahhari = 31;
+                    break;
+                case 4 : 
+                case 6 : 
+                case 9 : 
+                case 11 :
+                    jumlahhari = 30;
+                    break; 
+                case 2 :
+                    jumlahhari = 28;
+                    break;
+                default : 
+                    jumlahhari ="Bulan dan hari tidak ditemukan";
+                
+            }
+            
+            alert ("===== Dzakwan gallagher =====" + "\n" +
+                    "Nama hari :" + namahari +"\n" +
+                    "Role login :" + rolelogin + "\n" +
+                    "Kode jurusan :" + kodejurusan + "\n" +
+                    "Tarif parkir :" + tarifparkir + "\n" +
+                    "Jumlah hari dalam bulan :" + jumlahhari + "\n"                
+            );
+
+             
+    </script>
+</body>
+</html>
