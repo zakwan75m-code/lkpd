@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no 1//
+        let nilaipabp = Number(prompt("Masukan nilai PABP:"));
+        let nilaimtk = Number(prompt("Masukan nilai MTK:")); 
+        let nilaidpk = Number(prompt("Masukan nilai DPK:"));
+        let ratarata = (nilaidpk + nilaimtk + nilaipabp) / 3;
+        function nilai(ratarata) {
+            if (ratarata >= 80 && ratarata <= 100) {
+                hasil = "A";
+            }
+            else if (ratarata >= 70 && ratarata < 80) {
+                hasil = "B";
+            }
+            else if (ratarata >= 60 && ratarata < 70) {
+                hasil = "C";
+            }
+            else if (ratarata >= 50 && ratarata < 60) {
+                hasil = "D";
+            }
+            else if (ratarata >= 0 && ratarata < 45) {
+                hasil = "E";
+            }
+            else {
+                hasil = "K";
+            }
+
+            alert("Nilai PABP: " + nilaipabp + "\n" +
+                  "Nilai MTK: " + nilaimtk + "\n" +
+                  "Nilai DPK: " + nilaidpk + "\n" +
+                  "Rata-rata: " + ratarata + "\n" +
+                  "Grade: " + hasil);
+        }
+        try {
+            nilai(ratarata);
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+            
+
+        //no 2//
+    function pegawai (){
+    let kodepegawai = Number(prompt("Masukkan kode pegawai (11 digit):"));
+    let golongan = kodepegawai.toString().substring(0, 1);
+    let tglLahir = kodepegawai.toString().substring(1, 3);
+    let blnLahir = kodepegawai.toString().substring(3, 5);
+    let thnLahir = kodepegawai.toString().substring(5, 9);
+    let nomorUrut = kodepegawai.toString().substring(9, 11);
+
+    switch (golongan) {
+        case "1":
+            golongan = "I";
+            break;
+        case "2":
+            golongan = "II";
+            break;
+        case "3":
+            golongan = "III";
+            break;
+        case "4":
+            golongan = "IV";
+            break;
+        default:
+            golongan = "Tidak valid";
+    }
+
+    switch (blnLahir) {
+        case "01":
+            blnLahir = "Januari";
+            break;
+        case "02":
+            blnLahir = "Februari";
+            break;
+        case "03":
+            blnLahir = "Maret";
+            break;
+        case "04":
+            blnLahir = "April";
+            break;
+        case "05":
+            blnLahir = "Mei";
+            break;
+        case "06":
+            blnLahir = "Juni";
+            break;
+        case "07":
+            blnLahir = "Juli";
+            break;
+        case "08":
+            blnLahir = "Agustus";
+            break;
+        case "09":
+            blnLahir = "September";
+            break;
+        case "10":
+            blnLahir = "Oktober";
+            break;
+        case "11":
+            blnLahir = "November";
+            break;
+        case "12":
+            blnLahir = "Desember";
+            break;
+        default:
+            blnLahir = "Tidak valid";
+    }
+
+    alert ("Kode Pegawai: " + kodepegawai + "\n" +
+              "Golongan: " + golongan + "\n" +
+              "Tanggal Lahir: " + tglLahir + " " + blnLahir + " " + thnLahir + "\n" +
+              "Nomor Urut: " + nomorUrut);
+    }
+    try {
+        pegawai();
+    }catch (err){
+        alert("error" + err.name + " " + err.message )
+    }
+        
+        //no 3
+        function waktu () {
+        let jam = Number(prompt("Masukan jam:"));
+        let menit = Number(prompt("Masukan menit:"));
+        let detik = Number(prompt("Masukan detik:"));
+        if (jam >= 0 && jam < 24 && menit >= 0 && menit < 60 && detik >= 0 && detik < 60) {
+            let totalDetik = jam * 3600 + menit * 60 + detik;
+            let totalDetikSetelahDitambah = totalDetik + 1;
+
+            let jamBaru = Math.floor(totalDetikSetelahDitambah / 3600) % 24;
+            let menitBaru = Math.floor((totalDetikSetelahDitambah % 3600) / 60);
+            let detikBaru = totalDetikSetelahDitambah % 60;
+
+            alert("Data waktu: " + jam + ":" + menit + ":" + detik + "\n" +
+                "Waktu setelah ditambah satu detik: " + jamBaru + ":" + menitBaru + ":" + detikBaru);
+        } else {
+            alert("Waktu yang dimasukkan tidak valid.");
+        }
+        }
+        try {
+            waktu();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }   
+
+
+    </script>
+</body>
+</html>

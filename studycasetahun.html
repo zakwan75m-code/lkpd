@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //for
+        // function tahunKabisat() {
+        //     for (let tahun = 1600; tahun <=2026; tahun++) {
+        //         if (tahun % 400 == 0 || (tahun % 4 == 0 && tahun % 100 != 0)) {
+        //             console.log(`${tahun} adalah tahun kabisat`);
+        //         }else {
+        //             console.log(`${tahun} bukan tahun kabisat`);
+        //         }
+        //     }
+        // }
+        // tahunKabisat();
+
+        //while
+    //     function tahunKabisat() {
+    //         let tahun = 1600;
+    //         while (tahun <= 2026) {
+    //             if (tahun % 400 == 0 || (tahun % 4 == 0 && tahun % 100 != 0)) {
+    //                 console.log(`${tahun} adalah tahun kabisat`);
+    //             } else {
+    //                 console.log(`${tahun} bukan tahun kabisat`);
+    //             }
+    //             tahun++;
+    //         }
+    //     }
+    //     tahunKabisat();
+
+    //do while
+    function tahunKabisat() {
+        let tahun = 1600;
+        do {
+            if (tahun % 400 == 0 || (tahun % 4 == 0 && tahun % 100 != 0)) {
+                console.log(`${tahun} adalah tahun kabisat`);
+            } else {
+                console.log(`${tahun} bukan tahun kabisat`);
+            }
+            tahun++;
+        } while (tahun <= 2026);    
+    }
+    tahunKabisat();
+    </script>
+</body>
+</html>

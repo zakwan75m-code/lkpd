@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= device-width, initial-scale=1.0">
+    <title>Tabungan </title>
+</head>
+<body>
+    <script>
+        // A
+        let setoran = 0;
+        let bonus = 10000;
+        let bunga = 0.2;
+        let total = Number.parseFloat(setoran + bonus + setoran * bunga);
+        let dana = 0;
+
+        function gaji1() {
+            for (let dana = 1; dana <= 12; dana++) {
+              if (dana % 2 === 0) {
+                setoran += bonus;
+              }
+              if (dana % 3 === 0) {
+                setoran += setoran * bunga;
+              }
+              console.log("Bulan ke-" + dana + " = " + setoran);
+            }
+        }
+        try {
+         gaji1();
+        } catch (error) {
+         console.error("Terjadi error:", error);
+        }
+        // B
+        function gaji2() {
+          while (setoran <= total) {
+            if (dana % 2 === 0) {
+                setoran += bonus;
+            }
+            if (dana % 3 === 0) {
+                setoran += setoran * bunga;
+            }
+            console.log("Bulan ke-" + dana + " = " + setoran);
+          }
+        }
+
+        try {
+         gaji2();
+        } catch (error) {
+         console.error("Terjadi error:", error);
+        }
+
+         //C
+        function gaji3() {
+          do {
+            if (dana % 2 === 0) {
+              setoran += bonus;
+            }
+            if (dana % 3 === 0) {
+              setoran += setoran * bunga;
+            }
+            console.log("Bulan ke-" + dana + " = " + setoran);
+          } while (setoran <= total);
+        }
+        try {
+          gaji3();
+        } catch (error) {
+          console.error("Terjadi error:", error);
+        }
+    </script>
+</body>
+</html>

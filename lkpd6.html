@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juara Kelas</title>
+  </head>
+  <body>
+    <script>
+      //1
+      function juaraKelas() {
+        let namaJuara = "";
+        let nilaiTertinggi = 0;
+
+        //Input 15 siswa
+        for (let i = 1; i <= 15; i++) {
+          let nama = prompt("Masukkan nama siswa ke-" + i);
+          let total = 0;
+
+          //Input 5 mata pelajaran
+          let mtk = Number(prompt("Masukkan nilai MTK " + nama));
+          let indo = Number(prompt("Masukkan nilai INDO " + nama));
+          let ingg = Number(prompt("Masukkan nilai INGG " + nama));
+          let dpk = Number(prompt("Masukkan nilai DPK " + nama));
+          let agama = Number(prompt("Masukkan nilai Agama " + nama));
+
+          //Menghitung total nilai
+          total = mtk + indo + ingg + dpk + agama;
+
+          //Input kehadiran
+          let kehadiran = Number(prompt("Masukkan kehadiran " + nama + " (%)"));
+
+        //Memeriksa persyaratan
+          if (total >= 475 && kehadiran === 100) {
+            if (total > nilaiTertinggi) {
+              nilaiTertinggi = total;
+              namaJuara = nama;
+            } else if (total === nilaiTertinggi) {
+              namaJuara = namaJuara + "\n" + nama;
+            }
+          }
+        }
+
+        // Menampilkan hasil
+        if (namaJuara !== "") {
+          let hasil =
+            "JUARA KELAS " + "\n" +
+            "Nama Juara : " + namaJuara +"\n" +
+            "Nilai Tertinggi : " + nilaiTertinggi +"\n";
+          alert(hasil);
+          console.log(hasil);
+        } else {
+          alert(
+            "HASIL SELEKSI " +"\n" +
+              "Tidak ada siswa yang memenuhi syarat juara kelas.");
+        }
+      }try {
+            juaraKelas();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+
+      
+
+      //2
+      function ayam(){
+        let vip = Number(prompt("Membeli Tiket VIP sejumlah:"));
+        let eksekutif = Number(prompt("Membeli Tiket Eksekutif sejumlah:"));
+        let ekonomi = Number(prompt("Membeli Tiket Ekonomi sejumlah:"));
+
+        if (vip > 50 || eksekutif > 50 || ekonomi > 50 ||
+          vip < 0 || eksekutif < 0 || ekonomi < 0) {
+            alert ("Jumlah tiket per kelas harus antara 0 sampai 50! ");
+            return;
+          }
+
+        let untungVIP = 5;
+            if (vip >= 35) {
+                untungVIP = 25;
+            } else if (vip >= 20) {
+                untungVIP = 15;
+            }
+
+        let untungEksekutif = 2;
+            if (eksekutif >= 40) {
+                untungEksekutif = 20;
+            } else if (eksekutif >= 20) {
+                untungEksekutif = 10;
+            }
+
+        let hasilVIP = vip * 100000 * untungVIP / 100;
+        let hasilEksekutif = eksekutif * 75000 * untungEksekutif / 100;
+        let hasilEkonomi = ekonomi * 50000 * 7 / 100;
+
+        let totalTiket = vip + eksekutif + ekonomi;
+        let totalUntung = hasilVIP + hasilEksekutif + hasilEkonomi;
+
+        alert("Untung VIP: Rp." + hasilVIP + "\n" +
+        "Untung Eksekutif: Rp." + hasilEksekutif + "\n" +
+        "Untung Ekonomi: Rp." + hasilEkonomi + "\n" +
+        "Total tiket: " + totalTiket + "\n" +
+        "Total keuntungan: Rp" + totalUntung);
+
+        }try {
+            ayam();
+        }catch(err) {
+            alert("error" + err.name + " " + err.message)
+        }
+        
+    </script>
+  </body>
+</html>
