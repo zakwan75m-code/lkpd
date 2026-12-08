@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="booklet3"/>
+        <attribute name="authors" value="Dzakwaan"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-22 12:55:46 PM"/>
+        <attribute name="created" value="RHpha3dhYW47REVTS1RPUC1ETEFKRENGOzIwMjYtMDktMjI7MTI6NDY6NTUgUE07MzE3OA=="/>
+        <attribute name="edited" value="RHpha3dhYW47REVTS1RPUC1ETEFKRENGOzIwMjYtMDktMjI7MTI6NTU6NDYgUE07MTszMjg2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nomorkomputer" type="Integer" array="False" size=""/>
+            <input variable="nomorkomputer"/>
+            <if expression="nomorkomputer%2=0">
+                <then>
+                    <output expression="&quot;genap&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;ganjil&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

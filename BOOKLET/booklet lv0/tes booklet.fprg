@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="tes booklet"/>
+        <attribute name="authors" value="Dzakwaan"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-28 08:52:38 AM"/>
+        <attribute name="created" value="RHpha3dhYW47REVTS1RPUC1ETEFKRENGOzIwMjYtMDktMjg7MDg6MTM6MDIgQU07MzE2MA=="/>
+        <attribute name="edited" value="RHpha3dhYW47REVTS1RPUC1ETEFKRENGOzIwMjYtMDktMjg7MDg6NTI6MzggQU07MjszMjgx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="kondisi" type="String" array="False" size=""/>
+            <declare name="cuaca" type="String" array="False" size=""/>
+            <declare name="orang" type="Boolean" array="False" size=""/>
+            <input variable="kondisi"/>
+            <input variable="cuaca"/>
+            <input variable="orang"/>
+            <if expression="kondisi==&quot;malam&quot; || cuaca==&quot;mendung&quot; || orang">
+                <then>
+                    <output expression="&quot;ON&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;OFF&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

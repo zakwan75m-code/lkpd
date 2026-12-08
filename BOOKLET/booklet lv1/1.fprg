@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Peminjaman Laptop"/>
+        <attribute name="authors" value="Siswa"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-28 09:35:49 PM"/>
+        <attribute name="created" value="U2lzd2E7TEFQVE9QOzIwMjYtMTAtMjg7MTA6MDA6MDAgQU07MQ=="/>
+        <attribute name="edited" value="U2lzd2E7TEFQVE9QOzIwMjYtMTAtMjg7MTA6MDA6MDAgQU07MQ=="/>
+        <attribute name="edited" value="RHpha3dhYW47REVTS1RPUC1ETEFKRENGOzIwMjYtMTAtMjg7MDk6MzU6NDkgUE07MTszMjkx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jam, menit" type="Integer" array="False" size=""/>
+            <declare name="nama, nis, rombel, jenislaptop" type="String" array="False" size=""/>
+            <declare name="kartupelajar, bkp" type="Boolean" array="False" size=""/>
+            <output expression="&quot;Jam berapa Anda ingin meminjam laptop?&quot;" newline="True"/>
+            <input variable="jam"/>
+            <output expression="&quot;Menit berapa Anda ingin meminjam?&quot;" newline="True"/>
+            <input variable="menit"/>
+            <if expression="jam &gt;= 8 &amp;&amp; jam &lt;= 15 &amp;&amp; menit &lt;= 59">
+                <then>
+                    <output expression="&quot;Masukan nama anda :&quot;" newline="True"/>
+                    <input variable="nama"/>
+                    <output expression="&quot;Masukan NIS anda :&quot;" newline="True"/>
+                    <input variable="nis"/>
+                    <output expression="&quot;Masukan rombel anda :&quot;" newline="True"/>
+                    <input variable="rombel"/>
+                    <output expression="&quot;Jenis laptop apa yang kamu pinjam? :&quot;" newline="True"/>
+                    <input variable="jenislaptop"/>
+                    <if expression="nama != &quot;&quot; &amp;&amp; nis != &quot;&quot; &amp;&amp; rombel != &quot;&quot; &amp;&amp; jenislaptop != &quot;&quot;">
+                        <then>
+                            <output expression="&quot;Kartu Pelajar :&quot;" newline="True"/>
+                            <input variable="kartupelajar"/>
+                            <output expression="&quot;BKP:&quot;" newline="True"/>
+                            <input variable="bkp"/>
+                            <if expression="kartupelajar|| bkp">
+                                <then>
+                                    <output expression="&quot;=== PEMINJAMAN LAPTOP DISETUJUI ===&quot;" newline="True"/>
+                                    <output expression="&quot;Nama : &quot; &amp; nama" newline="True"/>
+                                    <output expression="&quot;NIS : &quot; &amp; nis" newline="True"/>
+                                    <output expression="&quot;Rombel : &quot; &amp; rombel" newline="True"/>
+                                    <output expression="&quot;Jenis Laptop : &quot; &amp; jenislaptop" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Peminjaman ditolak karena tidak ada jaminan!&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <output expression="&quot;Peminjaman ditolak! Data belum lengkap.&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Peminjaman ditolak! Di luar waktu peminjaman.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

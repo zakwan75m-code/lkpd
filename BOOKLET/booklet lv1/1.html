@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let jam = Number (prompt("Masukan jam:"))
+        let menit = Number (prompt("Masukan menit:"))
+        if (jam >= 8 && jam <= 15 && (jam<15 || menit == 0)){
+            let nama = (prompt("Masukan nama anda:"))
+            let nis = Number (prompt("Masukan nis anda:"))
+            let rombel = (prompt("Masukan rombel anda:"))
+            let jenislaptop = (prompt ("Masukan jenis laptop:"))
+            if ( nama !="" && nis !="" && rombel !="" && jenislaptop !="" ){
+                let kartupelajar = (prompt("Masukan kartu pelajar:"))
+                let bkp = (prompt("Masukan bkp:"))
+                if(kartupelajar == "iya" || bkp == "iya"){
+                   alert ("===== Peminjaman laptop =====" + "\n" +
+                        "Nama anda:" + nama + "\n" +
+                        "Nis anda:" + nis + "\n" +
+                        "Rombel anda:" + rombel + "\n" +
+                        "Jenis laptop:" + jenislaptop + "\n" +
+                        "Keterangan : Boleh meminjam"
+                    )
+                }else {
+                    alert ("Tidak boleh meminjam")
+                }
+            }else {
+                alert ("Data tidak lengkap")
+            }
+        }else {
+            alert ("Bukan waktunya")
+        }
+    </script>
+</body>
+</html>
