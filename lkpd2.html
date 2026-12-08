@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function gaji (){
+    let nama = prompt ("masukan nama") //input//
+    let gajipokok = Number(prompt ("masukan gaji pokok")) //input//
+    let tunjangan = gajipokok * 0.2 //proses//
+    let pajak = gajipokok * 0.15 //proses//
+    let gajibersih = (gajipokok - pajak) + tunjangan //proses//
+
+    alert ( " =====gaji karyawan=====" + "\n"+
+            "nama karyawan " + nama + "\n" +
+            "gaji pokok karyawan: " + gajipokok + "\n" +
+            "tunjangan karyawan : " + tunjangan + "\n" +
+            "pajak karyawan " + pajak + "\n" +
+            "gaji bersih karyawan " + gajibersih + "\n"
+    );
+    }
+    try {
+        gaji ();
+    }catch(err){
+        alert("code error!" + err.name + " " + err.massage);
+    }
+//lkpd 2 no 2
+    function totaldetik (){
+     let jam = Number (prompt ("masukan jam"))   
+     let menit = Number (prompt ("masukan menit"))
+     let detik = Number (prompt ("masukan detik"))
+     let totaldetik = (jam * 3600 ) + (menit * 60) + detik 
+    
+    alert ( "total detik adalah : " + totaldetik)
+    }
+    try {
+        totaldetik();
+    }catch(err){
+        alert("code error!" + err.name + " " + err.massage);
+    }
+
+//lkpd 2 no 3
+    function konversiwaktu (){
+    let jumlahdetik = Number(prompt ("masukan total detik:") )
+    let jam = Math.floor (jumlahdetik / 3600) 
+    let sisadetikjam = jumlahdetik % 3600 
+    let menit = Math.floor (sisadetikjam / 60) 
+    let sisadetikmenit  = sisadetikjam % 60 
+    alert ("====== hitung konversi waktu =====" +"\n" +
+            " jam : " + jam + "\n" +
+            " menit : " + menit + "\n" +
+            " detik : " + sisadetikmenit + "\n")
+    }
+    try {
+        konversiwaktu();
+    }catch(err){
+        alert("code error!" + err.name + " " + err.massage);
+    }
+
+
+    </script>
+</body>
+</html>

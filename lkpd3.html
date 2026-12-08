@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no1//
+        let berat = Number(prompt("Masukan berat buah(kg):")); 
+        function hargabuah (berat) {
+            let hargapergram = 5000;
+            let totalharga = berat * hargapergram * 10
+            let diskon = totalharga * 0.05
+            let hargadiskon = totalharga - diskon
+            window.alert("Harga buah sebelum diskon: Rp." + totalharga + "\n" +
+                "Harga buah setelah diskon: Rp." + hargadiskon);
+            return hargadiskon;
+        }
+        try {
+            hargabuah(berat);
+        }catch (err){
+            alert ("code error!" + err.name + " " + err.massage)
+        }
+
+        //no2//
+        let bilangan = Number(prompt("Masukan bilangan:"));
+        function hitung (a) {
+            let satuan = a % 10;
+            let puluhan = Math.floor((a % 100) / 10);
+            let ratusan = Math.floor((a % 1000) / 100);
+            let ribuan = Math.floor((a % 10000) / 1000);
+            let puluhribuan = Math.floor((a % 100000) / 10000);
+
+            alert("Puluhan ribuan: " + puluhribuan + "\n" +
+                "Ribuan: " + ribuan + "\n" +
+                "Ratusan: " + ratusan + "\n" +
+                "Puluhan: " + puluhan + "\n" +
+                "Satuan: " + satuan + "\n" );
+        }
+        try {
+             hitung(a);
+        }catch (err){
+            alert ("code error!" + err.name + " " + err.massage)
+        }
+       
+
+        //no3//
+
+        let fahrenheit = Number(prompt("Masukkan temperatur (Fahrenheit):"));
+        function hitung(suhu) {
+            let celcius = (suhu - 32) * 5 / 9;
+            if (celcius > 30) {
+                hasil = "Panas";
+        }
+            else if (celcius < 25) {
+              hasil = "Dingin";
+        }
+            else {
+                hasil = "Normal";
+        }
+        alert("Temperatur Fahrenheit: " + suhu + "\n" +
+            "Temperatur Celsius: " + celcius + "\n" +
+            "Kondisi cuaca: " + hasil);
+        }
+        try{
+            hitung(fahrenheit);
+        }catch(err){
+            alert("error" + err.name + " " + err.massage)
+        }
+        
+    </script>
+</body>
+</html>
